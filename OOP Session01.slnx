@@ -1,3 +1,8 @@
 <Solution>
+  <Folder Name="/Smart Delivery Management System/">
+    <File Path="DeliveryAddress.cs" />
+    <File Path="DeliveryCenter.cs" />
+    <File Path="Shipment.cs" />
+  </Folder>
   <Project Path="OOP Session01.csproj" />
 </Solution>
